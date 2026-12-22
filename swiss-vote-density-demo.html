@@ -1867,7 +1867,6 @@ function show(index){
  document.querySelector('h1').textContent='Swiss vote on individual taxation';
  document.title=page.label+' · Swiss vote on individual taxation';
  $('caption').textContent=voteCaption(g.parts.reduce((n,p)=>n+p.count,0),group);
- setZoom(1);
  const next=layoutCache.get(layoutKey(g.m))??restore(g);
  showScene(next);
  dwell=0;
